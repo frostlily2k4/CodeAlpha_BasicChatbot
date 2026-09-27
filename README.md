@@ -2,7 +2,7 @@
 
 ## 📌 Project Description
 
-Smart Chatbot is a Python-based chatbot developed as part of the CodeAlpha Python Programming Internship. It interacts with users through text, answers common questions, tells jokes, shares motivational quotes and fun facts, displays the current date and time, and performs simple calculations.
+Smart Chatbot is a Python-based chatbot developed. It interacts with users through text, answers common questions, tells jokes, shares motivational quotes and fun facts, displays the current date and time, and performs simple calculations.
 
 ## ✨ Features
 
@@ -43,4 +43,3 @@ CodeAlpha_BasicChatbot/
 
 JOTHI A
 
-CodeAlpha Python Programming Internship
